@@ -11,13 +11,13 @@ export function CompareTable({ majors }: { majors: MajorRecord[] }) {
         className="grid gap-4 bg-slate-50 px-4 py-4 sm:grid-cols-[180px_repeat(var(--cols),minmax(0,1fr))] sm:px-6"
         style={{ ["--cols" as string]: majors.length }}
       >
-        <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">Tieu chi</div>
+          <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">Tiêu chí</div>
         {majors.map((major) => (
           <div key={major.id} className="rounded-3xl bg-white p-4 shadow-sm">
             <p className="text-sm font-medium text-brand-600">{major.universityName}</p>
             <h3 className="mt-2 font-display text-xl font-semibold text-slate-900">{major.majorName}</h3>
             <Link href={`/nganh/${major.id}`} className="mt-3 inline-block text-sm font-semibold text-brand-600">
-              Xem chi tiet
+              Xem chi tiết
             </Link>
           </div>
         ))}
@@ -25,25 +25,25 @@ export function CompareTable({ majors }: { majors: MajorRecord[] }) {
 
       <div style={{ ["--cols" as string]: majors.length }}>
         <div className={rowClassName}>
-          <div className="text-sm font-semibold text-slate-900">Truong</div>
+          <div className="text-sm font-semibold text-slate-900">Trường</div>
           {majors.map((major) => (
             <div key={major.id} className="text-sm leading-6 text-slate-600">{major.universityName}</div>
           ))}
         </div>
         <div className={rowClassName}>
-          <div className="text-sm font-semibold text-slate-900">Nganh</div>
+          <div className="text-sm font-semibold text-slate-900">Ngành</div>
           {majors.map((major) => (
             <div key={major.id} className="text-sm leading-6 text-slate-600">{major.majorName}</div>
           ))}
         </div>
         <div className={rowClassName}>
-          <div className="text-sm font-semibold text-slate-900">Ma nganh</div>
+          <div className="text-sm font-semibold text-slate-900">Mã ngành</div>
           {majors.map((major) => (
             <div key={major.id} className="text-sm leading-6 text-slate-600">{major.majorCode}</div>
           ))}
         </div>
         <div className={rowClassName}>
-          <div className="text-sm font-semibold text-slate-900">To hop</div>
+          <div className="text-sm font-semibold text-slate-900">Tổ hợp</div>
           {majors.map((major) => (
             <div key={major.id} className="flex flex-wrap gap-2 text-sm leading-6 text-slate-600">
               {major.admissionCombinations.map((combination) => (
@@ -55,7 +55,7 @@ export function CompareTable({ majors }: { majors: MajorRecord[] }) {
           ))}
         </div>
         <div className={rowClassName}>
-          <div className="text-sm font-semibold text-slate-900">Diem chuan cac nam</div>
+          <div className="text-sm font-semibold text-slate-900">Điểm chuẩn các năm</div>
           {majors.map((major) => (
             <div key={major.id} className="space-y-2 text-sm leading-6 text-slate-600">
               {major.scoresByYear.map((score) => (
@@ -68,13 +68,13 @@ export function CompareTable({ majors }: { majors: MajorRecord[] }) {
           ))}
         </div>
         <div className={rowClassName}>
-          <div className="text-sm font-semibold text-slate-900">Diem cong uu tien</div>
+          <div className="text-sm font-semibold text-slate-900">Điểm cộng ưu tiên</div>
           {majors.map((major) => (
             <div key={major.id} className="text-sm leading-6 text-slate-600">{major.priorityBonus}</div>
           ))}
         </div>
         <div className={rowClassName}>
-          <div className="text-sm font-semibold text-slate-900">Tuyen thang</div>
+          <div className="text-sm font-semibold text-slate-900">Tuyển thẳng</div>
           {majors.map((major) => (
             <div key={major.id} className="text-sm leading-6 text-slate-600">{major.directAdmission}</div>
           ))}

@@ -11,11 +11,11 @@ export const defaultFilters: SearchFilters = {
 };
 
 export const scoreRangeOptions = [
-  { label: "Tat ca muc diem", value: "" },
-  { label: "Duoi 26 diem", value: "under-26" },
-  { label: "Tu 26 den duoi 27", value: "26-27" },
-  { label: "Tu 27 den duoi 28", value: "27-28" },
-  { label: "Tu 28 diem tro len", value: "28-plus" }
+  { label: "Tất cả mức điểm", value: "" },
+  { label: "Dưới 26 điểm", value: "under-26" },
+  { label: "Từ 26 đến dưới 27", value: "26-27" },
+  { label: "Từ 27 đến dưới 28", value: "27-28" },
+  { label: "Từ 28 điểm trở lên", value: "28-plus" }
 ];
 
 export const getLatestScore = (major: MajorRecord) => {
@@ -23,17 +23,15 @@ export const getLatestScore = (major: MajorRecord) => {
 };
 
 export const getScoreLabel = (value: string) => {
-  return scoreRangeOptions.find((option) => option.value === value)?.label ?? "Tat ca muc diem";
+  return scoreRangeOptions.find((option) => option.value === value)?.label ?? "Tất cả mức điểm";
 };
 
 const matchesScoreRange = (score: number, scoreRange: string) => {
   if (!scoreRange) return true;
-
   if (scoreRange === "under-26") return score < 26;
   if (scoreRange === "26-27") return score >= 26 && score < 27;
   if (scoreRange === "27-28") return score >= 27 && score < 28;
   if (scoreRange === "28-plus") return score >= 28;
-
   return true;
 };
 

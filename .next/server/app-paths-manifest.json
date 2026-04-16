@@ -1,7 +1,9 @@
 {
+  "/_not-found/page": "app/_not-found/page.js",
   "/page": "app/page.js",
   "/tra-cuu/page": "app/tra-cuu/page.js",
+  "/de-an/page": "app/de-an/page.js",
+  "/to-hop-mon/page": "app/to-hop-mon/page.js",
   "/gioi-thieu/page": "app/gioi-thieu/page.js",
-  "/so-sanh/page": "app/so-sanh/page.js",
-  "/nganh/[id]/page": "app/nganh/[id]/page.js"
+  "/so-sanh/page": "app/so-sanh/page.js"
 }

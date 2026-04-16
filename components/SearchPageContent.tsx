@@ -56,13 +56,13 @@ export function SearchPageContent({ initialKeyword = "" }: { initialKeyword?: st
       <section className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 className="font-display text-2xl font-semibold text-slate-900">Ket qua tra cuu</h2>
+            <h2 className="font-display text-2xl font-semibold text-slate-900">Kết quả tra cứu</h2>
             <p className="mt-1 text-sm text-slate-500">
-              {results.length} lua chon phu hop duoc tim thay tu bo loc hien tai.
+              {results.length} lựa chọn phù hợp được tìm thấy từ bộ lọc hiện tại.
             </p>
           </div>
           <p className="rounded-full bg-white/80 px-4 py-2 text-sm text-slate-500 shadow-sm">
-            Go toi dau, loc toi do.
+            Gõ tới đâu, lọc tới đó.
           </p>
         </div>
 
@@ -83,9 +83,9 @@ export function SearchPageContent({ initialKeyword = "" }: { initialKeyword?: st
           </div>
         ) : (
           <EmptyState
-            title="Chua tim thay ket qua phu hop"
-            description="Ban thu doi tu khoa, chon to hop khac hoac mo rong muc diem de xem them lua chon gan nhat."
-            actionLabel="Xoa tat ca bo loc"
+            title="Chưa tìm thấy kết quả phù hợp"
+            description="Bạn thử đổi từ khóa, chọn tổ hợp khác hoặc mở rộng mức điểm để xem thêm lựa chọn gần nhất."
+            actionLabel="Xóa tất cả bộ lọc"
             onAction={() => setFilters(defaultFilters)}
           />
         )}

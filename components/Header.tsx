@@ -6,10 +6,15 @@ import { usePathname } from "next/navigation";
 import { useCompare } from "@/components/CompareProvider";
 
 const navItems = [
-  { href: "/", label: "Trang chu" },
-  { href: "/tra-cuu", label: "Tra cuu" },
-  { href: "/so-sanh", label: "So sanh" },
-  { href: "/gioi-thieu", label: "Gioi thieu" }
+  { href: "/", label: "Trang chủ" },
+  { href: "/tra-cuu", label: "Tra cứu điểm chuẩn" },
+  { href: "/de-an", label: "Đề án tuyển sinh" },
+  { href: "/to-hop-mon", label: "Tổ hợp môn" },
+  { href: "/so-sanh", label: "So sánh" }
+];
+
+const secondaryNav = [
+  { href: "/gioi-thieu", label: "Giới thiệu" }
 ];
 
 export function Header() {
@@ -25,14 +30,29 @@ export function Header() {
           </div>
           <div>
             <p className="font-display text-xl font-bold tracking-tight text-slate-900">UniPath</p>
-            <p className="text-sm text-slate-500">Tra cuu tuyen sinh de hon</p>
+            <p className="text-sm text-slate-500">Tra cứu tuyển sinh dễ hơn</p>
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-2 md:flex">
+        <nav className="hidden items-center gap-2 xl:flex">
           {navItems.map((item) => {
+            const active = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`rounded-full px-4 py-2 text-sm font-medium transition ${
+                  active
+                    ? "bg-brand-100 text-brand-700"
+                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
+          {secondaryNav.map((item) => {
             const active = pathname === item.href;
-
             return (
               <Link
                 key={item.href}
@@ -53,7 +73,7 @@ export function Header() {
           href="/so-sanh"
           className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-4 py-2 text-sm font-semibold text-brand-700 transition hover:-translate-y-0.5 hover:bg-brand-100"
         >
-          So sanh
+          So sánh
           <span className="rounded-full bg-white px-2 py-0.5 text-xs text-brand-700 shadow-sm">
             {comparedIds.length}
           </span>
@@ -62,8 +82,7 @@ export function Header() {
 
       <div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-4 pb-4 md:hidden sm:px-6 lg:px-8">
         {navItems.map((item) => {
-          const active = pathname === item.href;
-
+          const active = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
           return (
             <Link
               key={item.href}

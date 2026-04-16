@@ -21,6 +21,16 @@
       "static/chunks/main-app.js",
       "static/chunks/app/tra-cuu/page.js"
     ],
+    "/de-an/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/de-an/page.js"
+    ],
+    "/to-hop-mon/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/to-hop-mon/page.js"
+    ],
     "/so-sanh/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
@@ -31,15 +41,10 @@
       "static/chunks/main-app.js",
       "static/chunks/app/gioi-thieu/page.js"
     ],
-    "/nganh/[id]/page": [
+    "/_not-found/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/nganh/[id]/page.js"
-    ],
-    "/nganh/[id]/not-found": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/nganh/[id]/not-found.js"
+      "static/chunks/app/_not-found/page.js"
     ]
   }
 }

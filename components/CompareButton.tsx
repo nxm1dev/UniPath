@@ -13,9 +13,9 @@ export function CompareButton({ id }: CompareButtonProps) {
   const active = isCompared(id);
 
   const label = useMemo(() => {
-    if (active) return "Da them so sanh";
-    if (comparedIds.length >= 3) return "Them se thay muc cu";
-    return "Them vao so sanh";
+    if (active) return "Đã thêm so sánh";
+    if (comparedIds.length >= 3) return "Thêm sẽ thay mục cũ";
+    return "Thêm vào so sánh";
   }, [active, comparedIds.length]);
 
   return (
