@@ -12,12 +12,12 @@ export default function ComparePage() {
   return (
     <div className="space-y-8">
       <section className="max-w-3xl animate-fade-up">
-        <p className="text-sm font-semibold uppercase tracking-[0.25em] text-brand-500">Trang so sanh</p>
+        <p className="text-sm font-semibold uppercase tracking-[0.25em] text-brand-500">Trang so sánh</p>
         <h1 className="mt-3 font-display text-4xl font-bold text-slate-900 sm:text-5xl">
-          Dat 2 hoac 3 lua chon canh nhau de de doi chieu.
+          Đặt 2 hoặc 3 lựa chọn cạnh nhau để dễ đối chiếu.
         </h1>
         <p className="mt-4 text-base leading-7 text-slate-600">
-          So sanh thong tin trong cung mot bang giup ban nhin ro su khac nhau ve diem chuan, to hop, uu tien va tuyen thang.
+          So sánh thông tin trong cùng một bảng giúp bạn nhìn rõ sự khác nhau về điểm chuẩn, tổ hợp, ưu tiên và tuyển thẳng.
         </p>
       </section>
 
@@ -41,7 +41,7 @@ export default function ComparePage() {
               onClick={clearCompare}
               className="rounded-full bg-brand-100 px-4 py-2 text-sm font-semibold text-brand-700 transition hover:bg-brand-200"
             >
-              Xoa danh sach so sanh
+              Xóa danh sách so sánh
             </button>
           </div>
 
@@ -49,8 +49,8 @@ export default function ComparePage() {
         </>
       ) : (
         <EmptyState
-          title="Ban chua chon muc nao de so sanh"
-          description="Hay vao trang tra cuu hoac trang chi tiet, nhan 'Them vao so sanh' de tao bang doi chieu cho rieng minh."
+          title="Bạn chưa chọn mục nào để so sánh"
+          description="Hãy vào trang tra cứu hoặc trang chi tiết, nhấn 'Thêm vào so sánh' để tạo bảng đối chiếu cho riêng mình."
         />
       )}
     </div>

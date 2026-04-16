@@ -14,11 +14,11 @@ export function UniversityCard({ major }: { major: MajorRecord }) {
           <p className="text-sm font-medium text-brand-600">{major.universityName}</p>
           <h3 className="mt-2 font-display text-2xl font-semibold text-slate-900">{major.majorName}</h3>
           <p className="mt-2 text-sm text-slate-500">
-            Ma nganh: <span className="font-semibold text-slate-700">{major.majorCode}</span> · {major.location}
+            Mã ngành: <span className="font-semibold text-slate-700">{major.majorCode}</span> · {major.location}
           </p>
         </div>
         <div className="rounded-2xl bg-brand-50 px-4 py-3 text-right">
-          <p className="text-xs uppercase tracking-[0.2em] text-brand-500">Diem moi nhat</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-brand-500">Điểm mới nhất</p>
           <p className="font-display text-3xl font-bold text-brand-700">{latestScore.toFixed(2)}</p>
         </div>
       </div>
@@ -41,7 +41,7 @@ export function UniversityCard({ major }: { major: MajorRecord }) {
           href={`/nganh/${major.id}`}
           className="rounded-full bg-brand-500 px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-600"
         >
-          Xem chi tiet
+          Xem chi tiết
         </Link>
         <CompareButton id={major.id} />
       </div>

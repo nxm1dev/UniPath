@@ -8,9 +8,9 @@ export function ScoreTable({ scores }: { scores: ScoreByYear[] }) {
       <table className="min-w-full text-left text-sm text-slate-600">
         <thead className="bg-slate-50 text-slate-900">
           <tr>
-            <th className="px-5 py-4 font-semibold">Nam</th>
-            <th className="px-5 py-4 font-semibold">Diem chuan</th>
-            <th className="px-5 py-4 font-semibold">Nhan xet nhanh</th>
+            <th className="px-5 py-4 font-semibold">Năm</th>
+            <th className="px-5 py-4 font-semibold">Điểm chuẩn</th>
+            <th className="px-5 py-4 font-semibold">Nhận xét nhanh</th>
           </tr>
         </thead>
         <tbody>
@@ -18,11 +18,11 @@ export function ScoreTable({ scores }: { scores: ScoreByYear[] }) {
             const previous = sortedScores[index - 1]?.score;
             const trend = previous
               ? score.score > previous
-                ? "Tang nhe"
-                : score.score < previous
-                  ? "Giam nhe"
-                  : "On dinh"
-              : "Moc tham khao";
+              ? "Tăng nhẹ"
+              : score.score < previous
+                ? "Giảm nhẹ"
+                : "Ổn định"
+              : "Mốc tham khảo";
 
             return (
               <tr key={score.year} className="border-t border-slate-100">

@@ -26,8 +26,8 @@ export function FilterPanel({ filters, onChange, options }: FilterPanelProps) {
     <div className="rounded-[28px] border border-white/70 bg-white/90 p-4 shadow-card backdrop-blur sm:p-5">
       <div className="mb-4 flex items-center justify-between gap-3">
         <div>
-          <p className="text-sm font-semibold text-slate-900">Bo loc thong minh</p>
-          <p className="text-sm text-slate-500">Thu hep ket qua nhanh theo nhu cau cua ban.</p>
+          <p className="text-sm font-semibold text-slate-900">Bộ lọc thông minh</p>
+          <p className="text-sm text-slate-500">Thu hẹp kết quả nhanh theo nhu cầu của bạn.</p>
         </div>
         <button
           type="button"
@@ -43,7 +43,7 @@ export function FilterPanel({ filters, onChange, options }: FilterPanelProps) {
           }
           className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-200"
         >
-          Xoa loc
+          Xóa lọc
         </button>
       </div>
 
@@ -53,7 +53,7 @@ export function FilterPanel({ filters, onChange, options }: FilterPanelProps) {
           onChange={(event) => updateField("universityName", event.target.value)}
           className={selectClassName}
         >
-          <option value="">Tat ca truong</option>
+          <option value="">Tất cả trường</option>
           {options.universities.map((item) => (
             <option key={item} value={item}>
               {item}
@@ -66,7 +66,7 @@ export function FilterPanel({ filters, onChange, options }: FilterPanelProps) {
           onChange={(event) => updateField("majorName", event.target.value)}
           className={selectClassName}
         >
-          <option value="">Tat ca nganh</option>
+          <option value="">Tất cả ngành</option>
           {options.majors.map((item) => (
             <option key={item} value={item}>
               {item}
@@ -79,7 +79,7 @@ export function FilterPanel({ filters, onChange, options }: FilterPanelProps) {
           onChange={(event) => updateField("location", event.target.value)}
           className={selectClassName}
         >
-          <option value="">Tat ca khu vuc</option>
+          <option value="">Tất cả khu vực</option>
           {options.locations.map((item) => (
             <option key={item} value={item}>
               {item}
@@ -92,7 +92,7 @@ export function FilterPanel({ filters, onChange, options }: FilterPanelProps) {
           onChange={(event) => updateField("combination", event.target.value)}
           className={selectClassName}
         >
-          <option value="">Tat ca to hop</option>
+          <option value="">Tất cả tổ hợp</option>
           {options.combinations.map((item) => (
             <option key={item} value={item}>
               {item}

@@ -14,7 +14,7 @@ export function HeroSearch() {
       <SearchBar
         value={keyword}
         onChange={setKeyword}
-        placeholder="Thu tim Dai hoc Bach khoa, Marketing, Cong nghe thong tin..."
+        placeholder="Thử tìm: Đại học Bách Khoa, Marketing, Công nghệ thông tin..."
       />
       <div className="flex flex-wrap items-center gap-3 text-sm text-slate-500">
         <button

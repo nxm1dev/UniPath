@@ -18,6 +18,29 @@ export type MajorRecord = {
   location: string;
 };
 
+export type University = {
+  name: string;
+  code: string;
+  slug: string;
+};
+
+export type UniversityAdmission = {
+  slug: string;
+  name: string;
+  quota: number;
+  methods: string[];
+  location: string;
+  year: number;
+};
+
+export type SubjectCombination = {
+  code: string;
+  subjects: string[];
+  universityCount: number;
+  majorCount: number;
+  url: string;
+};
+
 export type SearchFilters = {
   keyword: string;
   universityName: string;
@@ -25,4 +48,13 @@ export type SearchFilters = {
   location: string;
   combination: string;
   scoreRange: string;
+};
+
+export type AdmissionPlanFilters = {
+  keyword: string;
+  province: string;
+  schoolType: string;
+  method: string;
+  majorCategory: string;
+  combination: string;
 };
